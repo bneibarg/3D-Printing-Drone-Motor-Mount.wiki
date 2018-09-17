@@ -53,3 +53,24 @@ After the engraving is done, the cutter begins to cut the red lines from the ai 
 
 ![pg2](https://raw.githubusercontent.com/bneibarg/3D-Printing-Drone-Motor-Mount/master/printing2.jpg)
 
+## Step 3: Construction of drone box.
+
+In this step we start with a set of 6 pieces, 5 of which must be glued together.
+
+![c1](https://raw.githubusercontent.com/bneibarg/3D-Printing-Drone-Motor-Mount/master/construct1.jpg)
+
+The pieces with out the engraving must be assembled then glued using wood glue.
+
+![c2](https://raw.githubusercontent.com/bneibarg/3D-Printing-Drone-Motor-Mount/master/construct2.jpg)
+
+Now that the box is made we must cut and insert a foam piece. We start by measuring and marking a 5 1/2 inch square into the piece.
+![f1](https://raw.githubusercontent.com/bneibarg/3D-Printing-Drone-Motor-Mount/master/foam1.jpg)
+
+Once it is measured and marks it appears as so.
+
+![f2](https://raw.githubusercontent.com/bneibarg/3D-Printing-Drone-Motor-Mount/master/foam2.jpg)
+
+Now that it is measured we must bring it over to the buzz saw to cut the piece.
+
+![f3](https://raw.githubusercontent.com/bneibarg/3D-Printing-Drone-Motor-Mount/master/foam3.jpg)
+
