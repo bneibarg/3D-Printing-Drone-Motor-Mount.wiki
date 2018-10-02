@@ -1,0 +1,11 @@
+# Milling Drone Frame
+### The drone frame was made from milling a blank piece of double sided FR1. The process first begins by selecting the file within Bantam Tools.
+![m1](https://raw.githubusercontent.com/bneibarg/3D-Printing-Drone-Motor-Mount/master/mill1.jpg)
+### We mus then apply adhesive to the back side of our double sided FR1, in this case double sided tape, ensuring that the piece stays in place on the spoil board during the milling process.
+![m2](https://raw.githubusercontent.com/bneibarg/3D-Printing-Drone-Motor-Mount/master/mill2.jpg)
+### After the adhesive is applied, we must align the piece to the left corner of the spoil board, and also make sure that the front left corner is selected in the Bantom tools software. Considering the adhesive we are using changes the thickness of our overall piece, we must change the height of the z-axis to accompany for this width, ensuring that we do not mill into the spoil board.
+![](https://raw.githubusercontent.com/bneibarg/3D-Printing-Drone-Motor-Mount/master/mill3.jpg)
+### The next step is too insert all the safety windows, preventing any debris from exiting the machine and causing harm. These are windows that are inserted into place and stuck with sensored magnets that, if removed, will stop the job at place. After the windows are in place, press loading in the software to get mill head to desired location and mill the piece.
+![](https://raw.githubusercontent.com/bneibarg/3D-Printing-Drone-Motor-Mount/master/mill4.jpg)
+### After the milling process is complete, we must use the shop vacuum to clear the piece, windows, spoilboard, and tray of machine of debris. After this is complete we will remove the windows and begin removing our piece from the spoil board. The adhesive we used was very strong so this required using a very sharp flat edge and wedging it under our piece, slowly pulling it off the spoil board. Once removed, we can push our frame through the FR 1 and we have our drone frame.
+![m5](https://raw.githubusercontent.com/bneibarg/3D-Printing-Drone-Motor-Mount/master/mill5.jpg)
